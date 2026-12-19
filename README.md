@@ -5,7 +5,7 @@
 
 <div align="center">
 Go client library for operating with
-<a href="https://www.osaas.io">Eyevinn Open Source Cloud</a>
+<a href="https://www.liivo.ai/">Eyevinn Open Source Cloud</a>
 </div>
 
 <div align="center">
